@@ -38,8 +38,10 @@ body {
     color: rgb(0, 34, 255);
 }
 .container2 {
+    margin: 100px;
     display: flex;
     gap: 5%;    
+    justify-content: center;
 }
 .flex-item {
     width: 150px;
